@@ -1,0 +1,6 @@
+Step 1: Merge your modded app's classes.dex/classesN.dex with this dex
+
+Step 2: Copy the below code and paste it on your modded apps activity after Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V. Also recommend to use some obfuscation
+
+
+invoke-static {p0}, Lcom/goldenboot/toast/Toaster;->show(Landroid/content/Context;)V
